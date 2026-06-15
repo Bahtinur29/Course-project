@@ -1,0 +1,15 @@
+{
+  "name": "terminal-task-planner",
+  "version": "1.0.0",
+  "description": "Терминальный планировщик задач — консольное приложение для управления списком дел",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "web": "node server.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["task-manager", "cli", "planner", "курсовой-проект"],
+  "author": "",
+  "license": "MIT"
+}
